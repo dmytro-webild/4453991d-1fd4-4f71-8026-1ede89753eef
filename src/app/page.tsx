@@ -126,8 +126,8 @@ export default function WebAgency2Page() {
               gridVariant="uniform-all-items-equal"
               animationType="slide-up"
               metrics={[
-                { id: "price", value: "$299", title: "Monthly Rate", description: "Recurring automation & support", icon: CheckCircle2 },
-                { id: "setup", value: "$149", title: "Setup Fee", description: "One-time integration fee", icon: Zap },
+                { id: "price", value: "Available on Request", title: "Monthly Rate", description: "Recurring automation & support", icon: CheckCircle2 },
+                { id: "setup", value: "Low", title: "Setup Fee", description: "One-time integration fee", icon: Zap },
                 { id: "results", value: "100%", title: "Autopilot", description: "No work required from you", icon: Bot },
               ]}
             />
@@ -142,7 +142,7 @@ export default function WebAgency2Page() {
             { id: "1", title: "I'm not tech savvy.", content: "We handle the entire setup for you. You don't touch anything technical. Ever." },
             { id: "2", title: "I don't have time for this.", content: "That's exactly why you need it. Once it's set up it runs completely on autopilot." },
             { id: "3", title: "I already get reviews sometimes.", content: "Sometimes isn't a system. Our clients go from 1-2 reviews a month to 8-15 consistently." },
-            { id: "4", title: "Is it worth $299 a month?", content: "If this brings you just 2 extra jobs a month from better Google visibility, you're making $600-$1,000+ on a $299 investment." },
+            { id: "4", title: "Is it worth it?", content: "If this brings you just 2 extra jobs a month from better Google visibility, you're making significantly more than the monthly service cost." },
           ]}
         />
         <ContactCTA
