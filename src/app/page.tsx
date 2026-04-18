@@ -99,8 +99,8 @@ export default function WebAgency2Page() {
             <FeatureCardTwentySix
               title="What LiftOS Does For Your Business"
               description="Everything you need to dominate your local market."
-              textboxLayout="default"
-              useInvertedBackground={false}
+              textboxLayout="split"
+              useInvertedBackground={true}
               features={[
                 {
                   title: "Review Automation",                  description: "Automatically text every customer after a job. Double your reviews in 60 days or less.",                  buttonIcon: ArrowUpRight,
