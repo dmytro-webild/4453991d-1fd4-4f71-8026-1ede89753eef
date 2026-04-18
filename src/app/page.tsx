@@ -8,12 +8,10 @@ import FeatureBento from "@/components/sections/feature/FeatureBento";
 import FeatureCardTwentySix from "@/components/sections/feature/FeatureCardTwentySix";
 import FeatureCardSixteen from "@/components/sections/feature/FeatureCardSixteen";
 import MetricCardOne from "@/components/sections/metrics/MetricCardOne";
-import TeamCardFive from "@/components/sections/team/TeamCardFive";
 import FaqBase from "@/components/sections/faq/FaqBase";
 import ContactCTA from "@/components/sections/contact/ContactCTA";
 import FooterBase from "@/components/sections/footer/FooterBase";
-import TestimonialCardFifteen from "@/components/sections/testimonial/TestimonialCardFifteen";
-import { Sparkles, ArrowUpRight, Star, MessageSquare, Bot, Users, MapPin, Zap, CheckCircle2 } from "lucide-react";
+import { Sparkles, ArrowUpRight, Star, MessageSquare, Zap, CheckCircle2, Bot } from "lucide-react";
 
 export default function WebAgency2Page() {
   return (
@@ -25,7 +23,7 @@ export default function WebAgency2Page() {
       sizing="medium"
       background="none"
       cardStyle="glass-elevated"
-      primaryButtonStyle="metallic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="medium"
     >
@@ -99,7 +97,7 @@ export default function WebAgency2Page() {
             <FeatureCardTwentySix
               title="What LiftOS Does For Your Business"
               description="Everything you need to dominate your local market."
-              textboxLayout="split"
+              textboxLayout="default"
               useInvertedBackground={true}
               features={[
                 {
