@@ -7,11 +7,10 @@ import HeroSplitDoubleCarousel from "@/components/sections/hero/HeroSplitDoubleC
 import FeatureBento from "@/components/sections/feature/FeatureBento";
 import FeatureCardTwentySix from "@/components/sections/feature/FeatureCardTwentySix";
 import FeatureCardSixteen from "@/components/sections/feature/FeatureCardSixteen";
-import MetricCardOne from "@/components/sections/metrics/MetricCardOne";
 import FaqBase from "@/components/sections/faq/FaqBase";
 import ContactCTA from "@/components/sections/contact/ContactCTA";
 import FooterBase from "@/components/sections/footer/FooterBase";
-import { Sparkles, ArrowUpRight, Star, MessageSquare, Zap, CheckCircle2, Bot } from "lucide-react";
+import { Sparkles, ArrowUpRight, Star, MessageSquare, Zap } from "lucide-react";
 
 export default function WebAgency2Page() {
   return (
@@ -34,7 +33,6 @@ export default function WebAgency2Page() {
             { name: "Problem", id: "problem" },
             { name: "How It Works", id: "how-it-works" },
             { name: "Services", id: "services" },
-            { name: "Pricing", id: "pricing" },
           ]}
           button={{ text: "Book a Free Call", href: "#contact" }}
         />
@@ -112,21 +110,6 @@ export default function WebAgency2Page() {
                 {
                   title: "Performance Reporting",                  description: "Weekly reports sent to you showing exactly how many reviews we've helped you secure.",                  buttonIcon: ArrowUpRight,
                 }
-              ]}
-            />
-        </section>
-        <section id="pricing" data-section="pricing">
-            <MetricCardOne
-              title="Simple, Transparent Pricing"
-              description="No contracts. No surprises. Just results."
-              textboxLayout="default"
-              useInvertedBackground={true}
-              gridVariant="uniform-all-items-equal"
-              animationType="slide-up"
-              metrics={[
-                { id: "price", value: "Available on Request", title: "Monthly Rate", description: "Recurring automation & support", icon: CheckCircle2 },
-                { id: "setup", value: "Low", title: "Setup Fee", description: "One-time integration fee", icon: Zap },
-                { id: "results", value: "100%", title: "Autopilot", description: "No work required from you", icon: Bot },
               ]}
             />
         </section>
